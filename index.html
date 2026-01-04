@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apex Store - Premium e-commerce platform with latest products">
+    <meta name="keywords" content="shopping, products, electronics, fashion, home">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Apex Store - Premium E-commerce</title>
+</head>
+
+<body>
+    <header>
+        <nav id="products-container">
+            <button class="items active" data-tab="best-products"><span>
+                <i class="fa-solid fa-award nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Best Seller</p>
+            </span>
+            </button>
+            <button class="items" data-tab="mobiles-tablets-section"><span>
+                <i class="fa-solid fa-mobile-screen-button nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Mobiles</p>
+            </span>
+            </button>
+            <button class="items" data-tab="fashion-section"><span>
+                <i class="fa-solid fa-shirt nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Fashion</p>
+            </span>
+            </button>
+            <button class="items" data-tab="electronics-section"><span>
+                <i class="fa-solid fa-microchip nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Electronics</p>
+            </span>
+            </button>
+            <button class="items" data-tab="tv-appliance-section"><span>
+                <i class="fa-solid fa-tv nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Appliances</p>
+            </span>
+            </button>
+            <button class="items" data-tab="beauty-products-section"><span>
+                <i class="fa-solid fa-spa nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Beauty</p>
+            </span>
+            </button>
+            <button class="items" data-tab="home-furnitures-section"><span>
+                <i class="fa-solid fa-couch nav-icon" aria-hidden="true"></i>
+            </span>
+            <span>
+                <p>Home&Furnitures</p>
+            </span>
+            </button>
+            <i class="fa-solid fa-magnifying-glass" id="search-icon" role="button" tabindex="0"></i>
+            <div class="search-close">
+                <input id="search-input" class="hide" type="text" placeholder="Search products" aria-label="Search products">
+                <button id="close-search" class="hide" aria-label="Close search">X</button>
+            </div>
+            <button id="cart-button" aria-label="Shopping cart">Cart (<span id="cart-items">0</span>)</button>
+        </nav>
+    </header>
+
+    <main id="tabs-bar">
+        <section id="best-products" class="section" aria-label="Best products"></section>
+        <section id="mobiles-tablets-section" class="section hide" aria-label="Mobiles and tablets"></section>
+        <section id="fashion-section" class="section hide" aria-label="Fashion items"></section>
+        <section id="electronics-section" class="section hide" aria-label="Electronics"></section>
+        <section id="tv-appliance-section" class="section hide" aria-label="TV and appliances"></section>
+        <section id="beauty-products-section" class="section hide" aria-label="Beauty products"></section>
+        <section id="home-furnitures-section" class="section hide" aria-label="Home furniture"></section>
+    </main>
+
+    <div id="overlay" class="hide" role="dialog" aria-hidden="true">
+        <div class="modal">
+            <h2>CART ITEMS</h2>
+            <div class="modal-content" id="modal-content">    
+            </div>
+        </div>
+    </div>
+
+    <noscript>
+        <p style="color: white; text-align: center; padding: 20px;">Please enable JavaScript to use this application.</p>
+    </noscript>
+
+    <script defer src="script.js"></script>
+</body>
+
+</html>
